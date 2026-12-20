@@ -44,7 +44,7 @@
 
 ### GitHub Stats
 
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marquinhusgoncalves&theme=tokyonight" />&nbsp;<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marquinhusgoncalves&theme=tokyonight" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marcusvslgoncalves&theme=tokyonight" />&nbsp;<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marcusvslgoncalves&theme=tokyonight" />
 
 </div>
 
@@ -54,6 +54,6 @@
 
 ### Connect
 
-<a href="https://www.github.com/marquinhusgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/marcusviniciusgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" /></a>&nbsp;&nbsp;<a href="https://www.twitter.com/marcusvslgonc" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=twitter" width="48" height="48" /></a>&nbsp;&nbsp;<a href="http://www.instagram.com/marquinhusgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" /></a>
+<a href="https://github.com/marcusvslgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/marcusviniciusgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" /></a>&nbsp;&nbsp;<a href="https://x.com/marcusvslgonc" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=twitter" width="48" height="48" /></a>&nbsp;&nbsp;<a href="http://www.instagram.com/marquinhusgoncalves" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" /></a>
 
 </div>
